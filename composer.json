@@ -1,5 +1,5 @@
 {
-  "name": "dp-soft-co/webuzo",
+  "name": "lovra-tech/webuzo",
   "description": "Laravel client for Webuzo Admin and Enduser APIs",
   "type": "library",
   "license": "MIT",
@@ -10,10 +10,10 @@
     "hosting",
     "control-panel"
   ],
-  "homepage": "https://github.com/dp-soft-co/webuzo",
+  "homepage": "https://github.com/lovra-tech/webuzo",
   "support": {
-    "issues": "https://github.com/dp-soft-co/webuzo/issues",
-    "source": "https://github.com/dp-soft-co/webuzo"
+    "issues": "https://github.com/lovra-tech/webuzo/issues",
+    "source": "https://github.com/lovra-tech/webuzo"
   },
   "require": {
     "php": "^8.2",
